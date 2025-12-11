@@ -1,0 +1,1 @@
+# xbps_packages_i686
